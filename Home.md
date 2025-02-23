@@ -7,3 +7,5 @@ If you'd like to add compatibilities or make your own gryphons this wiki will he
 
 ## Discord
 Need further help or want to add suggestions of things to add to the wiki? join here for more https://discord.gg/kARxhUnHD9
+
+### Wiki is under construction as of now
