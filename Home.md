@@ -2,8 +2,8 @@
 If you'd like to add compatibilities or make your own gryphons this wiki will help you with some of the custom code that makes this mod work.
 
 ## Current Documented Features
-- A new leather category for Gryphon feathers
-- Preening Feature
+- A new leather category for gryphon feathers
+- Preening feature
 - Gryphon body parts
 
 ## Discord
