@@ -4,6 +4,7 @@ If you'd like to add compatibilities or make your own gryphons this wiki will he
 ## Current Documented Features
 - A new leather category for Gryphon feathers
 - Preening Feature
+- Gryphon body parts
 
 ## Discord
 Need further help or want to add suggestions of things to add to the wiki? join here for more https://discord.gg/kARxhUnHD9
