@@ -21,3 +21,6 @@ Current files that use this:
 * Hawkimport_Lung
 * Hawkimport_Kidney
 * Hawkimport_Wing
+* Hawkimport_Talon
+* Hawkimport_Leg
+* Hawkimport_Spine
